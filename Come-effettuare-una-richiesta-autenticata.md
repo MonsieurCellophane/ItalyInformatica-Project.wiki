@@ -1,5 +1,7 @@
 ## Descrizione
 
+### Prima richiesta - autenticazione
+
  * **Effettuare un post alla URL /api/auth/token specificando username, password:**
 
 `$ http -b POST http://127.0.0.1:8000/api/auth/token/ username="admin" password="Cellophane"`
@@ -7,6 +9,10 @@
  * **Effettuare la richiesta inserendo lo header HTTP 'X-Token: <token value>'**
 
 `http -v GET http://127.0.0.1:8008/test/ 'X-Token:224bc...hTlIifQ=='`
+
+### Richieste successive
+
+Il token ottenuto per la prima richiesta può essere riusato per ulteriori richieste fino alla sua scadenza (TBD).
 
 ## Esempio
 
