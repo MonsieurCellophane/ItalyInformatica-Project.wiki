@@ -1,12 +1,14 @@
 ## Descrizione
 
-### Prima richiesta - autenticazione
+### Prima richiesta - rilascio del token
 
- * **Effettuare un post alla URL /api/auth/token specificando username, password:**
+Ottenere un token tramite un post alla URL /api/auth/token specificando username, password, e.g.:
 
 `$ http -b POST http://127.0.0.1:8000/api/auth/token/ username="admin" password="Cellophane"`
 
- * **Effettuare la richiesta inserendo lo header HTTP 'X-Token: <token value>'**
+### Prima richiesta - uso del token
+
+Effettuare la richiesta inserendo lo header HTTP `X-Token: <token value>`, e.g.:  
 
 `http -v GET http://127.0.0.1:8008/test/ 'X-Token:224bc...hTlIifQ=='`
 
