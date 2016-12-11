@@ -18,10 +18,10 @@ Il token ottenuto per la prima richiesta può essere riusato per ulteriori richi
 
 ## Esempio
 
-Utilizzando lo script auth-request.sh che si trova nel folder bin/:
+Utilizzando lo script auth-request.sh che si trova nel folder bin/, per il server di sviluppo **lanciato sulla porta 8008**:
 
 
-    $ bin/auth-request.sh  -v -b http://127.0.0.1:8008   admin Cellophane
+    $ bin/auth-request.sh  -v -b http://127.0.0.1:8008   admin Cellophane /test/
     Acquired token: 2e34f395c1c9b88048967eb5298073625859521382efc6e8e1a4b3a8bd636dfa,eyJ1c2VybmFtZSI6ICJhZG1pbiIsICJ0aW1lc3RhbXAiOiAiMTQ4MTQ4MjcwMi43NyIsICJzZXNzaW9ua2V5IjogIjhXdUVOMUtQbGtrdjVURmoifQ==
     GET /test/ HTTP/1.1
     Accept: */*
