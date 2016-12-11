@@ -1,12 +1,16 @@
- * Effettuare un post alla URL /api/auth/token specificando username, password:
+ ## Descrizione
+
+ * **Effettuare un post alla URL /api/auth/token specificando username, password:**
 
 `$ http -b POST http://127.0.0.1:8000/api/auth/token/ username="admin" password="Cellophane"`
 
- * Effettuare la richiesta inserendo lo header HTTP 'X-Token: <token value>'
+ * **Effettuare la richiesta inserendo lo header HTTP 'X-Token: <token value>'**
 
 `http -v GET http://127.0.0.1:8008/test/ 'X-Token:224bc...hTlIifQ=='`
 
-ad esempio, utilizzando lo script auth-request.sh che si trova nel folder bin/:
+## Esempio
+
+Utilizzando lo script auth-request.sh che si trova nel folder bin/:
 
 
     $ bin/auth-request.sh  -v -b http://127.0.0.1:8008   admin Cellophane
