@@ -10,7 +10,7 @@ Ottenere un token tramite un post alla URL /api/auth/token specificando username
 
 Effettuare la richiesta inserendo lo header HTTP `X-Token: <token value>`, e.g.:  
 
-`http -v GET http://127.0.0.1:8008/test/ 'X-Token:224bc...hTlIifQ=='`
+`http -v GET http://127.0.0.1:8000/test/ 'X-Token:224bc...hTlIifQ=='`
 
 ### Richieste successive
 
