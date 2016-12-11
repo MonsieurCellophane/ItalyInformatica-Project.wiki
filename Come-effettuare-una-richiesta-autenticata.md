@@ -1,4 +1,4 @@
- ## Descrizione
+## Descrizione
 
  * **Effettuare un post alla URL /api/auth/token specificando username, password:**
 
