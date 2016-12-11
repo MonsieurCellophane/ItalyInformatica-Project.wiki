@@ -1,0 +1,34 @@
+1. Effettuare un post alla URL /api/auth/token specificando username, password:
+
+`$ http -b POST http://127.0.0.1:8000/api/auth/token/ username="admin" password="Cellophane"`
+
+2. Effettuare la richiesta inserendo lo header HTTP 'X-Token: <token value>'
+
+`http -v GET http://127.0.0.1:8008/test/ 'X-Token:224bc...hTlIifQ=='`
+
+ad esempio, utilizzando lo script auth-request.sh che si trova nel folder bin/:
+
+`$ bin/auth-request.sh  -v -b http://127.0.0.1:8008   admin Cellophane`
+`Acquired token: 2e34f395c1c9b88048967eb5298073625859521382efc6e8e1a4b3a8bd636dfa,eyJ1c2VybmFtZSI6ICJhZG1pbiIsICJ0aW1lc3RhbXAiOiAiMTQ4MTQ4MjcwMi43NyIsICJzZXNzaW9ua2V5IjogIjhXdUVOMUtQbGtrdjVURmoifQ==`
+`GET /test/ HTTP/1.1`
+`Accept: */*`
+`Accept-Encoding: gzip, deflate`
+`Connection: keep-alive`
+`Host: 127.0.0.1:8008`
+`User-Agent: HTTPie/0.9.9`
+`X-Token: 2e34f395c1c9b88048967eb5298073625859521382efc6e8e1a4b3a8bd636dfa,eyJ1c2VybmFtZSI6ICJhZG1pbiIsICJ0aW1lc3RhbXAiOiAiMTQ4MTQ4MjcwMi43NyIsICJzZXNzaW9ua2V5IjogIjhXdUVOMUtQbGtrdjVURmoifQ==`
+
+
+
+`HTTP/1.0 200 OK`
+`Allow: GET, HEAD, OPTIONS`
+`Content-Type: application/json`
+`Date: Sun, 11 Dec 2016 18:58:23 GMT`
+`Server: WSGIServer/0.1 Python/2.7.12`
+`Vary: Accept, Cookie`
+`X-Frame-Options: SAMEORIGIN`
+
+`{`
+    `"auth": "None", `
+    `"user": "admin"`
+`}`
